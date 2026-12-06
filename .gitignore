@@ -1,0 +1,17 @@
+# Data files
+data/
+raw/
+processed/
+*.parquet
+*.csv
+*.tar.gz
+
+# Environments & IDEs
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+metastore_db/
+spark-warehouse/
